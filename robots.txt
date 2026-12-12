@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.kiaanbhatta.com.np/sitemap.xml
+
+
+hello , bhauju , yo pendrive ko software problem ta hoina , hardware ma problem ho , hardware bhitra bata damage bhaya xa , ra yo aba , yeima kei pani store garna sakine hoina , pendrive the dekhineho , tara pendrive bhitra ko storage device , damage bhaya xa
